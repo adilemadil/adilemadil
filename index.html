@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>App4everyone! · Aplikasi saku untuk nakes</title>
+<meta name="description" content="Kumpulan aplikasi saku gratis buatan dr. Muhammad Adil: SakuIGD, OrthoKlas, dan Mini Pocket. Tanpa iklan, tanpa login, bisa dipakai offline.">
+<meta name="theme-color" content="#f3f2ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://adilemadil.github.io/">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adilemadil.github.io/">
+<meta property="og:title" content="App4everyone! · Aplikasi saku untuk nakes">
+<meta property="og:description" content="SakuIGD, OrthoKlas, dan Mini Pocket. Gratis, tanpa iklan, tanpa login, bisa offline.">
+<meta property="og:image" content="https://adilemadil.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+:root{
+  --bg:#f3f2ef; --card:#ffffff; --ink:#1b1d21; --muted:#5d6169; --line:#e3e1dc;
+  --chip:#f1efeb; --focus:#2f5fd0;
+  --igd:#c0272d; --klas:#0b6b78; --mini:#3b4cca;
+  --font:"IBM Plex Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#111316; --card:#1a1d21; --ink:#eceef0; --muted:#a2a7ae; --line:#2a2e34; --chip:#23272c; --focus:#8fb0ff;
+         --igd:#ef5a5f; --klas:#3bb3c1; --mini:#8b97ff; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:8px}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+
+header{padding:56px 0 28px}
+.eyebrow{font:600 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px;font-weight:700;text-wrap:balance}
+.lead{font-size:17px;color:var(--muted);max-width:56ch;margin:0}
+.lead strong{color:var(--ink);font-weight:600}
+.perks{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.perks li{font-size:14px;padding:7px 12px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
+
+h2{font-size:14px;font:600 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:40px 0 16px}
+
+.apps{display:grid;gap:14px}
+.app{display:grid;grid-template-columns:72px 1fr;gap:4px 18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;border-top:4px solid var(--accent)}
+.app img{width:72px;height:72px;border-radius:18px;grid-row:span 3}
+.app h3{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+.app .sub{margin:0;font-size:14px;font-weight:600;color:var(--accent)}
+.app p.desc{margin:8px 0 0;color:var(--muted);font-size:15.5px}
+.app .row{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+@media (prefers-color-scheme:dark){ .btn{color:#0f1114} }
+.btn:hover{filter:brightness(1.06)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font:500 13px/1 var(--mono);padding:7px 10px;border-radius:8px;background:var(--chip);color:var(--muted)}
+.tm{grid-column:1/-1;margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+
+.install{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.box h3{margin:0 0 8px;font-size:17px}
+.box ol{margin:0;padding-left:20px;color:var(--muted)}
+.box li{margin:4px 0}
+.box b{color:var(--ink)}
+
+.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--igd);border-radius:14px;padding:16px 20px;color:var(--muted);font-size:15px}
+.note strong{color:var(--ink)}
+
+.feedback{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.ghost{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:600}
+.ghost:hover{border-color:var(--muted)}
+
+footer{margin:48px 0 0;padding:24px 0 max(40px,env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:4px 0}
+
+@media (max-width:480px){
+  header{padding-top:40px}
+  .app{grid-template-columns:56px 1fr;padding:18px;gap:4px 14px}
+  .app img{width:56px;height:56px;border-radius:14px}
+  .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">App4everyone!</p>
+  <h1>Aplikasi saku untuk teman-teman nakes</h1>
+  <p class="lead">Dibuat <strong>dr. Muhammad Adil</strong> di sela jaga, dibantu Claude &amp; GitHub. Semuanya jalan di browser HP atau laptop, dan bisa dipasang seperti aplikasi biasa.</p>
+  <ul class="perks" aria-label="Keunggulan">
+    <li>Gratis</li><li>Tanpa iklan</li><li>Tanpa login</li><li>Bisa offline</li>
+  </ul>
+</header>
+
+<main>
+  <h2 id="apps">Aplikasi</h2>
+  <div class="apps">
+
+    <article class="app" style="--accent:var(--igd)">
+      <img src="sakuigd/icon-192.png" alt="" width="72" height="72">
+      <h3>SakuIGD</h3>
+      <p class="sub">Panduan saku IGD</p>
+      <p class="desc">Pas jaga terus nge-blank dosis? Ada 40 kasus gawat darurat (kenali cepat, 10 menit pertama, obat &amp; dosis), kalkulator drip dua arah, dosis anak, skor klinis, dan rumus cairan.</p>
+      <div class="row">
+        <a class="btn" href="sakuigd/">Buka SakuIGD</a>
+        <ul class="tags"><li>IGD</li><li>Dokter umum</li><li>Internsip</li></ul>
+      </div>
+    </article>
+
+    <article class="app" style="--accent:var(--klas)">
+      <img src="orthoklas/icon-192.png" alt="" width="72" height="72">
+      <h3>OrthoKlas</h3>
+      <p class="sub">Saku klasifikasi ortopedi</p>
+      <p class="desc">206 klasifikasi ortopedi dengan wizard dan gambar skema, kartu IGD ortopedi, panduan bidai &amp; gips, template konsul SpOT siap kirim ke WA, kalkulator skor, dan kuis.</p>
+      <div class="row">
+        <a class="btn" href="orthoklas/">Buka OrthoKlas</a>
+        <ul class="tags"><li>Ortopedi</li><li>Koas</li><li>IGD</li></ul>
+      </div>
+    </article>
+
+    <article class="app" style="--accent:var(--mini)">
+      <img src="minipocket/icon-192.png" alt="" width="72" height="72">
+      <h3>Mini Pocket</h3>
+      <p class="sub">Latihan TOEFL ITP®</p>
+      <p class="desc">Bank soal dengan pembahasan, simulasi berwaktu 140 soal, pola grammar yang paling sering keluar, kosakata, dan rencana latihan 4 minggu. Cocok buat persiapan PPDS atau beasiswa.</p>
+      <div class="row">
+        <a class="btn" href="minipocket/">Buka Mini Pocket</a>
+        <ul class="tags"><li>TOEFL ITP</li><li>PPDS</li><li>Beasiswa</li></ul>
+      </div>
+      <p class="tm">TOEFL and TOEFL ITP are registered trademarks of ETS. This product is not endorsed or approved by ETS.</p>
+    </article>
+
+  </div>
+
+  <h2 id="pasang">Cara pasang di HP</h2>
+  <div class="install">
+    <section class="box">
+      <h3>Android (Chrome)</h3>
+      <ol>
+        <li>Buka aplikasinya dari tombol di atas.</li>
+        <li>Ketuk menu <b>⋮</b> di pojok kanan atas.</li>
+        <li>Pilih <b>Instal aplikasi</b> atau <b>Tambahkan ke layar utama</b>.</li>
+      </ol>
+    </section>
+    <section class="box">
+      <h3>iPhone (Safari)</h3>
+      <ol>
+        <li>Buka aplikasinya di Safari.</li>
+        <li>Ketuk tombol <b>Bagikan</b> (kotak dengan panah ke atas).</li>
+        <li>Pilih <b>Tambah ke Layar Utama</b>.</li>
+      </ol>
+    </section>
+  </div>
+
+  <h2 id="catatan">Catatan</h2>
+  <div class="note">
+    <p style="margin:0 0 8px"><strong>Isi medis adalah alat bantu pengingat,</strong> bukan pengganti penilaian klinis, PPK rumah sakit, dan konsultasi DPJP. Selalu cek ulang setiap dosis.</p>
+    <p style="margin:0">Favorit dan progres latihan tersimpan di perangkatmu sendiri. Tidak ada iklan, akun, atau pelacak.</p>
+  </div>
+
+  <h2 id="masukan">Masukan</h2>
+  <p style="margin:0 0 12px;color:var(--muted)">Nemu kesalahan atau punya usul fitur? Kabari saja, sangat membantu.</p>
+  <div class="feedback">
+    <a class="ghost" href="https://instagram.com/adilemadil" rel="noopener">DM @adilemadil</a>
+    <a class="ghost" href="https://saweria.co/adilemadil" rel="noopener">☕ Traktir kopi</a>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 dr. Muhammad Adil · App4everyone!</p>
+  <p>Dibuat dengan bantuan Claude &amp; GitHub Pages.</p>
+</footer>
+
+</div>
+</body>
+</html>
