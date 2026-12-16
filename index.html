@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>App4everyone! · Aplikasi saku untuk nakes</title>
-<meta name="description" content="Kumpulan aplikasi saku gratis buatan dr. Muhammad Adil: SakuIGD, OrthoKlas, dan Mini Pocket. Tanpa iklan, tanpa login, bisa dipakai offline.">
+<meta name="description" content="Kumpulan aplikasi saku gratis buatan dr. Muhammad Adil: SakuIGD, SigapTrauma, OrthoKlas, dan Mini Pocket. Tanpa iklan, tanpa login, bisa dipakai offline.">
 <meta name="theme-color" content="#f3f2ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://adilemadil.github.io/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://adilemadil.github.io/">
 <meta property="og:title" content="App4everyone! · Aplikasi saku untuk nakes">
-<meta property="og:description" content="SakuIGD, OrthoKlas, dan Mini Pocket. Gratis, tanpa iklan, tanpa login, bisa offline.">
+<meta property="og:description" content="SakuIGD, SigapTrauma, OrthoKlas, dan Mini Pocket. Gratis, tanpa iklan, tanpa login, bisa offline.">
 <meta property="og:image" content="https://adilemadil.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,14 +25,14 @@
 :root{
   --bg:#f3f2ef; --card:#ffffff; --ink:#1b1d21; --muted:#5d6169; --line:#e3e1dc;
   --chip:#f1efeb; --focus:#2f5fd0;
-  --igd:#c0272d; --klas:#0b6b78; --mini:#3b4cca;
+  --igd:#c0272d; --sigap:#0f766e; --klas:#0b6b78; --mini:#3b4cca;
   --font:"IBM Plex Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){
   :root{ --bg:#111316; --card:#1a1d21; --ink:#eceef0; --muted:#a2a7ae; --line:#2a2e34; --chip:#23272c; --focus:#8fb0ff;
-         --igd:#ef5a5f; --klas:#3bb3c1; --mini:#8b97ff; }
+         --igd:#ef5a5f; --sigap:#2dd4bf; --klas:#3bb3c1; --mini:#8b97ff; }
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -115,6 +115,18 @@ footer p{margin:4px 0}
         <a class="btn" href="sakuigd/">Buka SakuIGD</a>
         <ul class="tags"><li>IGD</li><li>Dokter umum</li><li>Internsip</li></ul>
       </div>
+    </article>
+
+    <article class="app" style="--accent:var(--sigap)">
+      <img src="SigapTrauma/icon-192.png" alt="" width="72" height="72">
+      <h3>SigapTrauma</h3>
+      <p class="sub">Panduan saku trauma</p>
+      <p class="desc">Pasien trauma datang dan butuh langkah cepat? Ada 53 kartu dari primary survey sampai luka bakar, tenggelam, dan gigitan ular: kenali, tatalaksana, obat &amp; dosis, jebakan, plus pedoman Indonesia lengkap dengan sumber dan nomor halaman.</p>
+      <div class="row">
+        <a class="btn" href="SigapTrauma/">Buka SigapTrauma</a>
+        <ul class="tags"><li>Trauma</li><li>IGD</li><li>Dokter umum</li></ul>
+      </div>
+      <p class="tm">Ringkasan dari ATLS edisi ke-10 dan pedoman Kemenkes; belum direview spesialis. Bukan produk resmi ATLS atau American College of Surgeons. ATLS adalah merek dagang terdaftar pemiliknya.</p>
     </article>
 
     <article class="app" style="--accent:var(--klas)">
